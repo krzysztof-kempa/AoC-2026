@@ -1,4 +1,4 @@
-﻿// 
+﻿//
 var input = File.ReadAllLines(@"..\..\..\Input.txt");
 
 
